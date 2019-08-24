@@ -1,7 +1,7 @@
-Name:Tejaswi Ayyadapu
-Class id:10
+# Name:Tejaswi Ayyadapu
+# Class id:10
 
-ICP1
+# ICP1
 
 ## 1.Use the given dataset.Load it in hadoop hdfs
 
