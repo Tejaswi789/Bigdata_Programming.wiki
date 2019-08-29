@@ -2,6 +2,8 @@ Name:Tejaswi Ayyadapu
 
 Class id:10
 
+The data set below given to run the word count program
+
 ![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/Hadoop/ICP2/Documentation/1.JPG)
 
 
