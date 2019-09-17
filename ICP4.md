@@ -12,28 +12,28 @@
 ![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/Hadoop/ICP4/Documentation/4.3.JPG)
 
 ##  c.Find real life 10 distributor name who sold petrol in the least amount.
-![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/Hadoop/ICP4/Documentation/4.4.JPG)
+![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/Hadoop/ICP4/Documentation/4.3.JPG)
 
 ##  d.List all distributors who have this difference, along with the year and the difference which they have in that year.
-![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/Hadoop/ICP4/Documentation/4.5.JPG)
+![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/Hadoop/ICP4/Documentation/4.4.JPG)
 
 ##  2.Creating Hive Tables and Perform Queries for Use Case based on Olympics Data. 
-![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/Hadoop/ICP4/Documentation/4.6.JPG)
+![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/Hadoop/ICP4/Documentation/4.5.JPG)
 
 ##  a. Using the dataset list the total number of medals won by each country in swimming.
-![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/Hadoop/ICP4/Documentation/4.7.JPG)
+![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/Hadoop/ICP4/Documentation/4.6.JPG)
 
 ##  b.Display real life number of medals India won year wise.
 
-![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/Hadoop/ICP4/Documentation/4.8.JPG)
+![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/Hadoop/ICP4/Documentation/4.7.JPG)
 
 ## c.Find the total number of medals each country won display the name along with total medals.
 
-![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/Hadoop/ICP4/Documentation/4.9.JPG)
+![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/Hadoop/ICP4/Documentation/4.8.JPG)
 
 ## d.Find the real life number of gold medals each country won.
 
-![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/Hadoop/ICP4/Documentation/4.10.JPG)
+![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/Hadoop/ICP4/Documentation/4.9.JPG)
 
 ##  e.Which country got medals for Shooting, year wise classification?
 
