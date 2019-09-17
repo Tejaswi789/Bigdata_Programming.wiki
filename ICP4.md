@@ -24,18 +24,34 @@
 ![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/Hadoop/ICP4/Documentation/4.7.JPG)
 
 ##  b.Display real life number of medals India won year wise.
+
 ![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/Hadoop/ICP4/Documentation/4.8.JPG)
+
 ## c.Find the total number of medals each country won display the name along with total medals.
+
 ![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/Hadoop/ICP4/Documentation/4.9.JPG)
+
 ## d.Find the real life number of gold medals each country won.
+
 ![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/Hadoop/ICP4/Documentation/4.10.JPG)
+
 ##  e.Which country got medals for Shooting, year wise classification?
-![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/Hadoop/ICP4/Documentation/4.11.JPG)
+
+![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/Hadoop/ICP4/Documentation/4.10.JPG)
+
 ##  3.1.Create 3 tables called movies, ratings and users. Load the data into tables.
-![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/Hadoop/ICP4/Documentation/4.12.PNG)
+
+![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/Hadoop/ICP4/Documentation/4.11.JPG)
+
 ## a.For movies table:–List all movies with genre of movie is “Action” and “Drama”.
-![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/Hadoop/ICP4/Documentation/4.13.PNG)
+
+![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/Hadoop/ICP4/Documentation/4.12.PNG)
+
 ##  b.For Ratings table:–List movie ids of all movies with rating equal to 5.
-![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/Hadoop/ICP4/Documentation/4.14.PNG)
+
+
+![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/Hadoop/ICP4/Documentation/4.13.PNG)
+
 ##  c.Find top 11 average rated "Action" movies with descending order of rating.
-![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/Hadoop/ICP4/Documentation/4.3.JPG)
+
+![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/Hadoop/ICP4/Documentation/4.14.PNG)
