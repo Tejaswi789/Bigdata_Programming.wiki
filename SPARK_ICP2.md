@@ -1,10 +1,8 @@
-Name : Tejaswi Ayyadapu
+### Name : Tejaswi Ayyadapu
 
-Class id:2
+### Class id : 2
 
 ## Merge sort:
-
-
 
 ![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/SPARK/ICP2/Documentation/1.JPG)
 
