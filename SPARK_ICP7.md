@@ -12,14 +12,14 @@ Input:Adult.csv
 Input :car.csv
 ![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/SPARK/ICP7/Documentation/car.JPG)
 
-a.Naive bayes
+a.Random forest
 
 ![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/SPARK/ICP7/Documentation/2.JPG)
 
 output:
 ![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/SPARK/ICP7/Documentation/3.JPG)
 
-b.Decision Tree
+b.Naive bayes
 
 ![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/SPARK/ICP7/Documentation/4.JPG)
 
