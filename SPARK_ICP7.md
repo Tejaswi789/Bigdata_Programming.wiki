@@ -32,6 +32,14 @@ output
 
 ![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/SPARK/ICP7/Documentation/7.JPG)
 
-![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/SPARK/ICP7/Documentation/1.JPG)
+![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/SPARK/ICP7/Documentation/8.JPG)
+
+![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/SPARK/ICP7/Documentation/9.JPG)
+
+![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/SPARK/ICP7/Documentation/10.JPG)
+
+![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/SPARK/ICP7/Documentation/11.JPG)
+
+![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/SPARK/ICP7/Documentation/13.JPG)
 
 ![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/SPARK/ICP7/Documentation/1.JPG)
