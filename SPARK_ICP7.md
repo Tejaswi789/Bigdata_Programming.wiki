@@ -35,11 +35,16 @@ output
 
 ![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/SPARK/ICP7/Documentation/7.JPG)
 
+decision tree
+
 ![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/SPARK/ICP7/Documentation/8.JPG)
+
+output
 
 ![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/SPARK/ICP7/Documentation/9.JPG)
 
-logistic regression
+
+linear regression
 
 ![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/SPARK/ICP7/Documentation/10.JPG)
 
@@ -47,7 +52,7 @@ output
 
 ![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/SPARK/ICP7/Documentation/11.JPG)
 
-linear regression
+logistic regression
 
 ![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/SPARK/ICP7/Documentation/12.JPG)
 
