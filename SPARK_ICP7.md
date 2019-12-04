@@ -1,0 +1,33 @@
+Name Tejaswi Ayyadapu
+class id:2
+
+ICP7
+
+Part 1:Classification
+
+Input:Adult.csv
+
+![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/SPARK/ICP7/Documentation/1.JPG)
+
+a.Naive bayes
+
+![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/SPARK/ICP7/Documentation/2.JPG)
+
+output:
+![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/SPARK/ICP7/Documentation/3.JPG)
+
+b.Decision Tree
+
+![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/SPARK/ICP7/Documentation/4.JPG)
+
+output
+
+![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/SPARK/ICP7/Documentation/5.JPG)
+
+c.Random Forest
+
+![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/SPARK/ICP7/Documentation/6.JPG)
+
+output
+
+![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/SPARK/ICP7/Documentation/7.JPG)
