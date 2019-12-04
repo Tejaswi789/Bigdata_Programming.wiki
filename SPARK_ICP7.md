@@ -9,6 +9,9 @@ Input:Adult.csv
 
 ![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/SPARK/ICP7/Documentation/1.JPG)
 
+Input :car.csv
+![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/SPARK/ICP7/Documentation/car.JPG)
+
 a.Naive bayes
 
 ![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/SPARK/ICP7/Documentation/2.JPG)
@@ -36,12 +39,19 @@ output
 
 ![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/SPARK/ICP7/Documentation/9.JPG)
 
+logistic regression
+
 ![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/SPARK/ICP7/Documentation/10.JPG)
+
+output
 
 ![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/SPARK/ICP7/Documentation/11.JPG)
 
+linear regression
+
 ![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/SPARK/ICP7/Documentation/12.JPG)
+
+output
 
 ![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/SPARK/ICP7/Documentation/13.JPG)
 
-![](https://github.com/Tejaswi789/Bigdata_Programming/blob/master/SPARK/ICP7/Documentation/car.JPG)
